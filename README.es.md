@@ -87,6 +87,14 @@ PHP 8.2–8.5 · Laravel 11–13 · Livewire 3/4 · Filament 3/5 · MySQL 8 · P
 
 Bolus es un proyecto personal, **no un dispositivo médico**. No ha sido validado, certificado ni revisado por ninguna autoridad sanitaria, y no sustituye el consejo médico profesional ni tu propio protocolo de diabetes. La IA de Bolus explica y acompaña; nunca decide dosis. Ante una urgencia, sigue tu propia pauta y llama a emergencias.
 
+## Publicar el sitio
+
+El sitio vive en \`site/\` en la rama \`main\` y se publica en la rama \`gh-pages\`, que es la que sirve GitHub Pages:
+
+\`\`\`bash
+./publish.sh "mensaje"
+\`\`\`
+
 ## Licencia
 
 Documentación y sitio: MIT — ver [LICENSE](LICENSE). Las aplicaciones de SubastaFacil no se distribuyen bajo esta licencia.
