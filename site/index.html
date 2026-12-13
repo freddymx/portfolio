@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfredo Pineda — backend engineer, PHP/Laravel and applied AI</title>
+<meta name="description" content="Two bodies of work: Bolus, a local-first diabetes companion built with AI, and SubastaFacil, a judicial auctions platform and its integration hub.">
+<meta property="og:title" content="Alfredo Pineda — backend engineer, PHP/Laravel and applied AI">
+<meta property="og:description" content="Two bodies of work: Bolus, a local-first diabetes companion built with AI, and SubastaFacil, a judicial auctions platform and its integration hub.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='%230f6b57'/></svg>">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="./"><span class="dot"></span> Alfredo Pineda</a>
+    <nav>
+      <a class="hide-sm" href="#work">Work</a>
+      <a class="hide-sm" href="#bolus">Bolus</a>
+      <a class="hide-sm" href="#subastafacil">SubastaFacil</a>
+      <a class="hide-sm" href="#evidence">Evidence</a>
+      <a class="hide-sm" href="https://github.com/freddymx/portfolio">Repository</a>
+      <a class="lang" href="es.html">ES</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <span class="eyebrow">Backend engineer · PHP / Laravel · 20+ years</span>
+    <h1>Backends that talk to systems that do not agree with each other.</h1>
+    <p class="lede">I build PHP/Laravel backends for products that live on top of portals without an API, legacy schemas, captchas, e-mail and CRMs — and, on my own time, I apply the same craft to the problem I know best: my own diabetes.</p>
+    <div class="cta">
+      <a class="btn primary" href="#work">See the two projects</a>
+      <a class="btn ghost" href="es.html">Leer en español</a>
+    </div>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Two bodies of work</h2>
+    <p class="sub">One is the product I run for a company. The other is the one I built for myself. Both are documented in public, and both are grounded in the same discipline: the engine calculates, the model explains.</p>
+    <div class="pillars">
+      <article class="pillar personal">
+        <span class="kicker">Personal project</span>
+        <h3>Bolus — a diabetes companion built with AI</h3>
+        <p>Living with type 1 diabetes for 40 years means dozens of decisions a day: is this reading a real trend or a lagging sensor, is this alert an episode or the dawn phenomenon, what does this meal mean for the next three hours.</p>
+        <ul>
+          <li>Three surfaces: a native mobile app, a desktop app and a voice assistant on an ESP32-S3.</li>
+          <li>Local-first, model included: inference on your own hardware, your own RAG instance, your own keys.</li>
+          <li>The reusable part is open source: <a href="https://github.com/freddymx/ai-kit-core">ai-kit</a>, a RAG toolkit for Laravel published on Packagist.</li>
+        </ul>
+        <a class="more" href="https://github.com/freddymx/bolus-project">Read the Bolus documentation →</a>
+      </article>
+      <article class="pillar professional">
+        <span class="kicker">Professional project · SubastaFacil</span>
+        <h3>Judicial auctions, from the BOE to the portals</h3>
+        <p>A platform that ingests judicial auctions from the Spanish Official State Gazette, enriches them with land registry, socioeconomic and housing data, values them, and publishes each property to three portals — plus an integration hub that turns portal e-mail notifications into structured CRM leads.</p>
+        <ul>
+          <li>Four production backends: Datum, b24, laravel-login-boe and FotocasaPro.</li>
+          <li>Legacy multi-connection schemas, 8 third-party APIs, unattended browser automation with AI on captchas.</li>
+          <li>Technical sheets for each one, verified against the code, in Spanish and English.</li>
+        </ul>
+        <a class="more" href="#subastafacil">See the SubastaFacil section →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="bolus">
+  <div class="wrap">
+    <h2>Bolus — AI as a layer, not as the product</h2>
+    <p class="sub">The clinical values — time in range, trend, bolus impact, alert urgency — are deterministic code with tests. The model explains them, answers open questions and never decides a dose.</p>
+    <div class="principles">
+      <div class="principle">
+        <div class="n">01</div>
+        <div>
+          <h3>The engine calculates, the model explains</h3>
+          <p>Every clinical number is computed by tested code. The language model only explains and answers; it never computes a dose and never decides whether a period improved.</p>
+        </div>
+      </div>
+      <div class="principle">
+        <div class="n">02</div>
+        <div>
+          <h3>Local-first, including the model</h3>
+          <p>Inference can run on your own hardware over an OpenAI-compatible endpoint (LM Studio, Lemonade, llama.cpp). The patient queries their own RAG instance with their own key. The app ships no corpus and no key.</p>
+        </div>
+      </div>
+      <div class="principle">
+        <div class="n">03</div>
+        <div>
+          <h3>Emergency-first, always</h3>
+          <p class="quote">“I explain and accompany you, I don't decide for you. In an emergency, follow your protocol and call emergency services.”</p>
+          <p>That line lives in the component, not in a settings screen. It cannot be switched off.</p>
+        </div>
+      </div>
+      <div class="principle">
+        <div class="n">04</div>
+        <div>
+          <h3>Evidence before opinion</h3>
+          <p>The assistant contrasts what the sensor says with what the patient's own literature says. The CGM says what is happening; the library says what the literature says about it. Never the other way around.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="shots" style="margin-top:34px">
+      <figure>
+        <img src="assets/panel-assistant.png" alt="The panel with the alert feed showing a high glucose alert" loading="lazy">
+        <figcaption>Typed alerts with their urgency and what to do.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/assistant-chat.png" alt="The assistant screen with current glucose and the emergency disclaimer" loading="lazy">
+        <figcaption>The assistant, with the emergency disclaimer always visible.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/history-tir.png" alt="History screen with mean, time in range, estimated GMI and variability" loading="lazy">
+        <figcaption>Time in range, estimated GMI and variability for any window.</figcaption>
+      </figure>
+    </div>
+
+    <div class="metrics" style="margin-top:34px">
+      <div class="metric"><b>784</b><span>tests in the companion app</span></div>
+      <div class="metric"><b>27,088</b><span>assertions, all passing</span></div>
+      <div class="metric"><b>225</b><span>tests across the ai-kit suite</span></div>
+      <div class="metric"><b>387</b><span>assertions in firmware host tests</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="subastafacil">
+  <div class="wrap">
+    <h2>SubastaFacil — the professional body of work</h2>
+    <p class="sub">Spanish judicial auctions are published in a format meant for manual reading. Turning that into a commercial pipeline — and into structured leads for a CRM — is the problem these four backends solve.</p>
+
+    <div class="flow">
+      <div class="node src"><b>BOE</b><span>Subastas judiciales, sin API</span></div>
+      <div class="arrow">→</div>
+      <div class="node"><b>Ingesta</b><span>Descarga y normalización</span></div>
+      <div class="arrow">→</div>
+      <div class="node"><b>Enriquecimiento</b><span>Catastro · INE · Vivienda</span></div>
+      <div class="arrow">→</div>
+      <div class="node"><b>Valoración</b><span>Mercado vs. tasación</span></div>
+      <div class="arrow">→</div>
+      <div class="node dst"><b>Publicación</b><span>Tres portales, idempotente</span></div>
+      <div class="arrow">→</div>
+      <div class="node dst"><b>CRM</b><span>Leads desde email</span></div>
+    </div>
+
+    <div class="grid four">
+      <article class="card">
+        <span class="tag">Reference project</span>
+        <h3>Datum</h3>
+        <p>The complete platform: ingestion, enrichment, valuation and multi-portal publication, with four Filament panels for sales, legal, IT and VIP investors.</p>
+        <ul>
+          <li>Laravel 11 · Filament 3 · MySQL ×2 legacy</li>
+          <li>41 models, 14 services, 11 queue jobs, 17 policies</li>
+          <li>4 role-separated panels, 23 Artisan commands</li>
+        </ul>
+        <span class="num">326 commits · ~35,500 lines</span>
+      </article>
+      <article class="card">
+        <span class="tag">Integration hub</span>
+        <h3>b24</h3>
+        <p>Eight property portals that only notify by e-mail become structured leads in Bitrix24, behind a unified REST API.</p>
+        <ul>
+          <li>Laravel 11 · IMAP · MySQL ×3</li>
+          <li>35 REST endpoints: leads, prospects, contacts, Excel</li>
+          <li>Scheduler every minute, custom Monolog handler</li>
+        </ul>
+        <span class="num">246 commits · 9,197 lines</span>
+      </article>
+      <article class="card">
+        <span class="tag">Automation + AI</span>
+        <h3>laravel-login-boe</h3>
+        <p>Unattended sessions on portals with no API and a captcha: real browser sessions, vision model on the captcha, human fallback by e-mail.</p>
+        <ul>
+          <li>Laravel 12 · Chrome headless over CDP</li>
+          <li>Captcha solved by a vision model (DeepSeek)</li>
+          <li>Human fallback form + 2FA codes over IMAP</li>
+        </ul>
+        <span class="num">147 commits · 4,085 lines</span>
+      </article>
+      <article class="card">
+        <span class="tag">Anti-corruption layer</span>
+        <h3>FotocasaPro</h3>
+        <p>Isolates the rest of the product from a third-party API with an unstable contract, behind our own versioned contract.</p>
+        <ul>
+          <li>Laravel 11 · MySQL · Pest</li>
+          <li>13 own endpoints under /api/v1</li>
+          <li>Transactional writes that include the external call</li>
+        </ul>
+        <span class="num">12 commits · 2,953 lines</span>
+      </article>
+    </div>
+
+    <p class="sub" style="margin-top:28px">Full technical sheets — architecture, stack, metrics and CV bullets, verified against the code — are published in the repository: <a href="https://github.com/freddymx/portfolio/tree/main/docs">docs</a>.</p>
+
+    <div class="notice">
+      <strong>Note</strong>
+      <p>These are production systems belonging to a company I work for. The repositories are private and the documentation describes architecture and decisions only — no credentials, no customer data, no internal hosts.</p>
+    </div>
+  </div>
+</section>
+
+<section id="evidence">
+  <div class="wrap">
+    <h2>Where each skill is demonstrated</h2>
+    <p class="sub">Every row points at concrete code, not at a claim.</p>
+    <table>
+      <thead><tr><th>Capability</th><th>Evidence</th></tr></thead>
+      <tbody>
+        <tr><td>Third-party API integration</td><td>Datum (8 APIs), b24 (8 portals + CRM), FotocasaPro (Inmofactory)</td></tr>
+        <tr><td>Scraping and browser automation</td><td>Datum (BOE HTTP + Browsershot), laravel-login-boe (Chrome over CDP)</td></tr>
+        <tr><td>Modelling over legacy schemas</td><td>Datum (2 connections, 41 models), b24 (3 connections)</td></tr>
+        <tr><td>Async processing and scheduling</td><td>Datum (11 queue jobs + scheduler), b24 (every minute), login-boe (daily cleanup)</td></tr>
+        <tr><td>Performance: cache, subqueries, pagination</td><td>Datum (TTL, aggregates, fast-paginate), FotocasaPro (cache + benchmark)</td></tr>
+        <tr><td>Security: RBAC, throttling, encryption</td><td>Datum (17 policies, key rotation), login-boe (encrypted credentials)</td></tr>
+        <tr><td>AI applied to a real problem</td><td>login-boe (vision model + human fallback), Bolus (RAG assistant, local inference)</td></tr>
+        <tr><td>Own API design</td><td>b24 (35 endpoints), FotocasaPro (13), Datum (5)</td></tr>
+        <tr><td>Quality: tests and static analysis</td><td>Bolus (784 + 225 + 387 assertions), Datum (PHPStan level 5), FotocasaPro (Pest)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Stack</h2>
+    <p class="sub">What I reach for.</p>
+    <ul class="chips">
+      <li>PHP 8.2–8.5</li><li>Laravel 11–13</li><li>Livewire 3 / 4</li><li>Filament 3 / 5</li>
+      <li>MySQL 8</li><li>PostgreSQL + pgvector</li><li>SQLite</li><li>Redis</li>
+      <li>Queues &amp; scheduler</li><li>Sanctum</li><li>Spatie permissions</li><li>PHPStan</li><li>Pest / PHPUnit</li>
+      <li>Laravel AI SDK</li><li>RAG</li><li>Tool calling</li><li>Local inference</li><li>LM Studio</li><li>Lemonade</li>
+      <li>NativePHP mobile</li><li>ESP32-S3</li><li>C++ / LVGL</li><li>Docker</li><li>Podman</li><li>Linux</li><li>Git</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <p><strong>Alfredo Pineda</strong> — backend engineer, Santa Cruz de Tenerife.</p>
+      <p class="small">Bolus is a personal project, not a medical device, and is not validated, certified or reviewed by any health authority. The AI explains and accompanies; it does not decide medication doses. In an emergency, follow your own protocol and call your emergency services.</p>
+    </div>
+    <div>
+      <p><a href="https://github.com/freddymx/portfolio">Portfolio repository</a> · <a href="https://github.com/freddymx/bolus-project">Bolus</a> · <a href="https://github.com/freddymx/ai-kit-core">ai-kit</a></p>
+      <p class="small">Documentation licensed MIT. The SubastaFacil applications are not distributed under this license.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
