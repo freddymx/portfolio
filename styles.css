@@ -104,6 +104,16 @@ td code, p code, li code { background: var(--green-soft); color: #0a4e40; paddin
 .shots img { width: 100%; border-radius: 12px; border: 1px solid var(--line); display: block; }
 .shots figcaption { font-size: 14px; color: var(--ink-soft); margin-top: 10px; }
 
+h3.subhead { font-size: 21px; letter-spacing: -.015em; margin: 42px 0 4px; }
+.surfaces { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 24px; align-items: start; }
+.surfaces figure, .gallery figure { margin: 0; }
+.surfaces img, .gallery img { width: 100%; border-radius: 12px; border: 1px solid var(--line); display: block; background: var(--surface); }
+.surfaces figcaption, .gallery figcaption { font-size: 14px; color: var(--ink-soft); margin-top: 10px; }
+.surfaces .device img { border-radius: 16px; }
+.phone-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.gallery { display: grid; gap: 20px; margin-top: 32px; }
+.gallery .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
 .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .metric { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
 .metric b { display: block; font-size: 30px; letter-spacing: -.03em; line-height: 1.1; }
@@ -126,4 +136,6 @@ footer .small { font-size: 13.5px; margin-top: 18px; color: #7b8189; }
   .bar nav { gap: 14px; }
   .bar nav a.hide-sm { display: none; }
   .flow .arrow { display: none; }
+  .surfaces { grid-template-columns: 1fr; }
+  .gallery .pair { grid-template-columns: 1fr; }
 }
